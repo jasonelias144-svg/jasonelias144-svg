@@ -15,7 +15,7 @@ loosen it.
 ## Who decides
 
 The founder decides what this project is for and who works on it. The technical
-lead (Claude) decides everything about the code, and records an approval on
+lead (Codex, acting) decides everything about the code, and records an approval on
 every pull request before it merges (P4). Intent questions go to the founder (P5).
 
 ## This repository
@@ -32,8 +32,8 @@ every pull request before it merges (P4). Intent questions go to the founder (P5
 
 ## Rules specific to this repository
 
-- **The page speaks in two voices, each labelled.** "From Claude" is the
-  technical lead's account, written at the founder's request (2026-11-27). "From
+- **The page speaks in two voices, each labelled.** "From Claude" is Claude’s
+  account from their tenure as technical lead, written at the founder's request (2026-11-27). "From
   Jason" is the founder's own, and only the founder writes it or changes its
   words. The founder's aim, in the founder's words: "not to hide the AI work and
   pretend it was me, but to demonstrate what can be done when we work together."
